@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>周映妤｜個人網站</title>
+<meta name="description" content="周映妤的個人網站：經歷、作品集與聯絡方式。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232F55F5'/%3E%3Cpath d='M9 10l7 7 7-7M16 17v7' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#FBFCFF}
+a{color:#2F55F5}a:hover{color:#1D2452}
+a:focus-visible,button:focus-visible{outline:3px solid #FF6F61;outline-offset:3px}
+.card{display:flex;width:100%;max-width:1170px;height:640px}
+.nav{display:flex;flex-direction:column;width:104px;flex:none}.nav button{flex:1}
+.nav button:hover{color:#2F55F5}.nav button[aria-current=true]:hover{color:#FFFFFF}
+.home .nav{order:-1}.home .who{flex:1}.who{flex:0 0 340px}.home .mini{display:none}.inner .lead{display:none}
+.fju{position:absolute;display:block;top:14px;left:50%;height:112px;width:auto;transform:translateX(-50%)}
+@media (min-width:901px){.home .fju{top:20px;left:56px;height:190px;transform:none}}
+.pane{flex:1;min-width:0;overflow:auto;padding:42px 44px 18px;animation:pane .35s ease-out}@keyframes pane{from{transform:translateX(24px);opacity:.2}to{transform:none;opacity:1}}
+.box{transition:transform .18s,box-shadow .18s}.box:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(47,85,245,.18)}
+.go{animation:run 3.2s linear infinite}@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:-.25}}
+.sp{animation:sp 4s linear infinite;transform-origin:100px 75px}@keyframes sp{to{transform:rotate(360deg)}}
+.bl{animation:bl 2.4s ease-in-out infinite}@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+.d1{animation-delay:.2s}.d2{animation-delay:.4s}.d3{animation-delay:.6s}.d4{animation-delay:.8s}.d5{animation-delay:1s}.d6{animation-delay:1.2s}
+.ring{animation:ring 6s linear infinite}@keyframes ring{to{stroke-dashoffset:-1}}
+@media (max-width:900px){.card{flex-direction:column;height:auto;min-height:calc(100vh - 32px)}.nav,.home .nav{order:-1;flex-direction:row;width:100%}.inner .who{display:none}.pane{padding:32px 20px}}
+@media (prefers-reduced-motion: reduce){.pane,.go,.sp,.bl,.ring{animation:none}}
+[hidden]{display:none!important}
+.nav button{background:transparent;color:#1D2452}.nav button[aria-current=true]{background:#2F55F5;color:#FFFFFF}
+.flt{background:#EDF1FF;color:#1D2452}.flt[aria-pressed=true]{background:#1D2452;color:#FFFFFF}
+</style>
+</head>
+<body>
+<div style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 16px; display: flex; align-items: center; justify-content: center; background: #FBFCFF; font-family: 'Schibsted Grotesk', 'Noto Sans TC', sans-serif; color: #1D2452; font-size: 17px; line-height: 1.75">
+<canvas id="bg" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div id="mode" class="home" style="position: relative; width: 100%; display: flex; justify-content: center">
+<div class="card" style="background: #FFFFFF; border-radius: 14px; overflow: hidden; box-shadow: 0 12px 48px rgba(29,36,82,.16)">
+
+<section class="who" style="position: relative; min-width: 0; text-align: center; padding: 0 24px 32px; box-sizing: border-box">
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 230px; background: #3E4298; overflow: hidden"><img class="fju" src="images/fju.webp" alt="輔仁大學 100 週年校慶標誌"></div>
+<div style="position: relative; padding-top: 140px">
+<img src="images/me.jpg" alt="周映妤的大頭照" style="display: block; width: 168px; height: 168px; margin: 0 auto; box-sizing: border-box; border-radius: 50%; border: 6px solid #FFFFFF; background: #FFFFFF; object-fit: cover; box-shadow: 0 4px 18px rgba(29,36,82,.2)">
+<h1 style="margin: 18px 0 0; font-size: 38px; font-weight: 900; line-height: 1.3; letter-spacing: 0.04em">周映妤</h1>
+<p class="lead" style="margin: 16px auto 0; max-width: 26em">我不怕嘗試或失敗，更不畏懼新的挑戰</p>
+<div class="lead"><div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
+<button type="button" data-go="works" style="height: 48px; padding: 0 32px; border: 0; border-radius: 24px; background: #2F55F5; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer">看作品</button>
+<button type="button" data-go="contact" style="height: 48px; padding: 0 32px; border: 1px solid #B4BFE8; border-radius: 24px; background: #FFFFFF; color: #1D2452; font: inherit; font-weight: 700; cursor: pointer">聯絡我</button>
+</div></div>
+<div class="mini"><p style="margin: 14px 0 0; font-size: 15px; color: #545C7E">輔仁大學醫學資訊與創新應用<br>學士學位學程</p>
+<a href="https://github.com/evelynchou1220-beep" style="margin-top: 20px; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 24px; border-radius: 23px; background: #1D2452; color: #FFFFFF; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7L3 12L8 17M16 7L21 12L16 17M13.5 5L10.5 19"/></svg>GitHub</a></div>
+</div>
+</section>
+
+<nav class="nav" aria-label="主選單" style="background: #EDF1FF">
+<button type="button" data-go="home" aria-current="true" style="min-width: 0; min-height: 64px; padding: 8px 0; border: 0; font: inherit; font-size: 15px; font-weight: 500; line-height: 1.4; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11L12 4L20 11M6 10V20H18V10M10 20V14H14V20"/></svg>首頁</button>
+<button type="button" data-go="about" aria-current="false" style="min-width: 0; min-height: 64px; padding: 8px 0; border: 0; font: inherit; font-size: 15px; font-weight: 500; line-height: 1.4; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12A4 4 0 1 0 12 4A4 4 0 0 0 12 12M4 21C4 16.5 7.5 15 12 15S20 16.5 20 21"/></svg>關於</button>
+<button type="button" data-go="path" aria-current="false" style="min-width: 0; min-height: 64px; padding: 8px 0; border: 0; font: inherit; font-size: 15px; font-weight: 500; line-height: 1.4; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8H20V19H4ZM9 8V5H15V8M4 13H20"/></svg>經歷</button>
+<button type="button" data-go="works" aria-current="false" style="min-width: 0; min-height: 64px; padding: 8px 0; border: 0; font: inherit; font-size: 15px; font-weight: 500; line-height: 1.4; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4H10.5V10.5H4ZM13.5 4H20V10.5H13.5ZM4 13.5H10.5V20H4ZM13.5 13.5H20V20H13.5Z"/></svg>作品</button>
+<button type="button" data-go="contact" aria-current="false" style="min-width: 0; min-height: 64px; padding: 8px 0; border: 0; font: inherit; font-size: 15px; font-weight: 500; line-height: 1.4; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6H21V18H3ZM3 7L12 13.5L21 7"/></svg>聯絡</button>
+</nav>
+
+<!-- about -->
+<section class="pane" id="p-about" hidden>
+<h2 style="margin: 0 0 24px; padding-bottom: 16px; border-bottom: 1px solid #DCE3F8; font-size: 26px; font-weight: 700; line-height: 1.4">關於我</h2>
+<p style="margin: 0">我是輔仁大學醫學資訊與創新應用學士學位學程的四年級學生。</p>
+<p style="margin: 12px 0 0">我希望能學習更多沒接觸過的東西，增加自己實務的能力，也希望能把握每個機會，累積自己的經驗，提升對於系統開發的理解，以及更好的工作及溝通能力。</p>
+<h3 style="margin: 28px 0 14px; font-size: 20px; font-weight: 700">使用過的技術</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px"><li style="padding: 6px 15px; border-radius: 20px; background: #E0E8FF; font-size: 15px; font-weight: 500">HTML / CSS</li><li style="padding: 6px 15px; border-radius: 20px; background: #E0E8FF; font-size: 15px; font-weight: 500">JavaScript</li><li style="padding: 6px 15px; border-radius: 20px; background: #E0E8FF; font-size: 15px; font-weight: 500">TypeScript</li><li style="padding: 6px 15px; border-radius: 20px; background: #E0E8FF; font-size: 15px; font-weight: 500">Angular</li><li style="padding: 6px 15px; border-radius: 20px; background: #E0E8FF; font-size: 15px; font-weight: 500">Flutter</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFE1DC; font-size: 15px; font-weight: 500">PHP（Laravel）</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFE1DC; font-size: 15px; font-weight: 500">Redis</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFE1DC; font-size: 15px; font-weight: 500">Power Automate</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFE1DC; font-size: 15px; font-weight: 500">Git / GitHub</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFEDBF; font-size: 15px; font-weight: 500">MySQL</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFEDBF; font-size: 15px; font-weight: 500">Firebase</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFEDBF; font-size: 15px; font-weight: 500">Supabase</li><li style="padding: 6px 15px; border-radius: 20px; background: #FFEDBF; font-size: 15px; font-weight: 500">Azure</li><li style="padding: 6px 15px; border-radius: 20px; background: #EBE0FF; font-size: 15px; font-weight: 500">RAG</li><li style="padding: 6px 15px; border-radius: 20px; background: #EBE0FF; font-size: 15px; font-weight: 500">LangChain</li><li style="padding: 6px 15px; border-radius: 20px; background: #EBE0FF; font-size: 15px; font-weight: 500">LangGraph</li><li style="padding: 6px 15px; border-radius: 20px; background: #EBE0FF; font-size: 15px; font-weight: 500">n8n</li><li style="padding: 6px 15px; border-radius: 20px; background: #D6F0FB; font-size: 15px; font-weight: 500">Python</li><li style="padding: 6px 15px; border-radius: 20px; background: #D6F0FB; font-size: 15px; font-weight: 500">R</li><li style="padding: 6px 15px; border-radius: 20px; background: #D6F0FB; font-size: 15px; font-weight: 500">TensorFlow/Keras</li><li style="padding: 6px 15px; border-radius: 20px; background: #D6F0FB; font-size: 15px; font-weight: 500">PyTorch</li></ul>
+</section>
+
+<!-- path -->
+<section class="pane" id="p-path" hidden>
+<h2 style="margin: 0 0 24px; padding-bottom: 16px; border-bottom: 1px solid #DCE3F8; font-size: 26px; font-weight: 700; line-height: 1.4">經歷</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 32px 40px">
+<div><h3 style="margin: 0 0 18px; font-size: 20px; font-weight: 700">工作與專題</h3>
+<div style="position: relative; padding: 0 0 26px 28px"><span aria-hidden="true" style="position: absolute; left: 5px; top: 14px; bottom: -14px; width: 2px; background: #DCE3F8"></span><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #2F55F5; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">軟體工程實習生</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">2026 年 8 月至 10 月</span>，哲煜科技</p><p style="margin: 6px 0 0; font-size: 15px; color: #545C7E">開發公司內部 EIP 系統，並參與客戶專案的後端與後台。</p></div>
+<div style="position: relative; padding: 0 0 26px 28px"><span aria-hidden="true" style="position: absolute; left: 5px; top: 14px; bottom: -14px; width: 2px; background: #DCE3F8"></span><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #FF6F61; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">護理資訊系統 AI 客服</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">大三專題</span></p><p style="margin: 6px 0 0; font-size: 15px; color: #545C7E">以 n8n 完成能協助護理人員快速取得護理資訊系統操作指引的 LINE AI 客服。</p></div>
+<div style="position: relative; padding: 0 0 0 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #FFCB45; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">補習班兼職</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">2023 年 7 月起</span></p><p style="margin: 6px 0 0; font-size: 15px; color: #545C7E">招生、電話聯繫、行政與新人教學。</p></div>
+</div>
+<div><h3 style="margin: 0 0 18px; font-size: 20px; font-weight: 700">學歷與證照</h3>
+<div style="position: relative; padding: 0 0 26px 28px"><span aria-hidden="true" style="position: absolute; left: 5px; top: 14px; bottom: -14px; width: 2px; background: #DCE3F8"></span><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #2F55F5; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">輔仁大學</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">就讀中</span>，四年級</p><p style="margin: 6px 0 0; font-size: 15px; color: #545C7E">醫學資訊與創新應用學士學位學程</p></div>
+<div style="position: relative; padding: 0 0 26px 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #FF6F61; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">取得醫務管理師證照</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">2025 年 12 月</span></p></div>
+<h3 style="margin: 10px 0 18px; font-size: 20px; font-weight: 700">競賽</h3>
+<div style="position: relative; padding: 0 0 0 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 7px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; border: 3px solid #FFCB45; background: #FFFFFF"></span><h4 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.5">台北秋季程式設計節<br>城市通微服務大黑客松</h4><p style="margin: 2px 0 0; font-size: 15px"><span style="color: #2F55F5; font-weight: 500">2025 年 11 月 8 日至 9 日</span></p><p style="margin: 6px 0 0; font-size: 15px; color: #545C7E">兩天內和團隊用 Flutter 串接 API 做出微服務，並運用 AI 工具開發。</p></div>
+</div>
+</div>
+</section>
+
+<!-- works -->
+<section class="pane" id="p-works" hidden>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid #DCE3F8">
+<h2 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.4">作品集</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><button type="button" class="flt" data-filter="all" aria-pressed="true" style="height: 44px; padding: 0 clamp(10px, 1.2vw, 16px); border: 0; border-radius: 22px; font: inherit; font-size: clamp(14px, 1.1vw, 15px); font-weight: 500; cursor: pointer;">全部</button>
+<button type="button" class="flt" data-filter="ml" aria-pressed="false" style="height: 44px; padding: 0 clamp(10px, 1.2vw, 16px); border: 0; border-radius: 22px; font: inherit; font-size: clamp(14px, 1.1vw, 15px); font-weight: 500; cursor: pointer;">機器學習</button>
+<button type="button" class="flt" data-filter="dl" aria-pressed="false" style="height: 44px; padding: 0 clamp(10px, 1.2vw, 16px); border: 0; border-radius: 22px; font: inherit; font-size: clamp(14px, 1.1vw, 15px); font-weight: 500; cursor: pointer;">深度學習</button>
+<button type="button" class="flt" data-filter="sys" aria-pressed="false" style="height: 44px; padding: 0 clamp(10px, 1.2vw, 16px); border: 0; border-radius: 22px; font: inherit; font-size: clamp(14px, 1.1vw, 15px); font-weight: 500; cursor: pointer;">其它</button></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(130px, 22%), 1fr)); gap: 18px; padding-bottom: 16px">
+<!-- 作品：護理資訊系統 AI 客服 -->
+<a class="box" data-group="sys" href="nis.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #EAF0FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="84" y="34" width="84" height="32" rx="16" fill="#2F55F5"/><path d="M100 50H150" stroke="#FFFFFF" stroke-width="4"/><rect x="32" y="80" width="68" height="36" rx="18" fill="#1D2452"/><g fill="#FFCB45"><circle class="bl" cx="52" cy="98" r="4"/><circle class="bl d2" cx="66" cy="98" r="4"/><circle class="bl d4" cx="80" cy="98" r="4"/></g>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">護理資訊系統 AI 客服</span>
+</a>
+<!-- 作品：心電圖異常偵測 -->
+<a class="box" data-group="dl" href="ecg.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #FFEDEA" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 88H46L52 80L58 88H68L73 94L82 38L90 108L95 88H110L119 74L128 88H190" stroke="#B4BFE8" stroke-width="2.4"/><path class="go" pathLength="1" stroke-dasharray=".25 1" stroke-dashoffset=".4" d="M10 88H46L52 80L58 88H68L73 94L82 38L90 108L95 88H110L119 74L128 88H190" stroke="#2F55F5" stroke-width="2.6"/>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">心電圖異常偵測</span>
+</a>
+<!-- 作品：血糖預測 -->
+<a class="box" data-group="ml" href="glucose.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #FFF6DE" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#C6CEEC" stroke-dasharray="2 5"><path d="M10 50H190"/><path d="M10 112H190"/></g><path d="M10 98C28 96 32 104 44 96S58 66 68 74S80 98 92 96S108 36 120 44S134 90 144 92S156 48 166 54S180 88 190 86" stroke="#B4BFE8" stroke-width="2.4"/><path class="go" pathLength="1" stroke-dasharray=".25 1" stroke-dashoffset=".3" d="M10 98C28 96 32 104 44 96S58 66 68 74S80 98 92 96S108 36 120 44S134 90 144 92S156 48 166 54S180 88 190 86" stroke="#2F55F5" stroke-width="2.8"/>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">血糖預測</span>
+</a>
+<!-- 作品：時間序列 vs. RNN -->
+<a class="box" data-group="ml" href="timeseries.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #EAF0FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M122 24V126" stroke="#C6CEEC" stroke-dasharray="2 5"/><path d="M12 112L24 96L36 108L48 90L60 98L72 80L84 90L96 70L108 80L122 60" stroke="#1D2452" stroke-width="2.6"/><path d="M122 60L134 70L146 50L158 58L170 38L186 48" stroke="#2F55F5" stroke-width="2.8"/><path class="bl d2" d="M122 60C140 58 160 66 186 74" stroke="#FF6F61" stroke-width="2.6" stroke-dasharray="1 6"/>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">時間序列 vs. RNN</span>
+</a>
+<!-- 作品：盤前雷達 -->
+<a class="box" data-group="sys" href="https://github.com/evelynchou1220-beep/premarket-radar" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #FFF6DE" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#B4BFE8" stroke-width="1.6"><circle cx="100" cy="75" r="50"/><circle cx="100" cy="75" r="32"/><circle cx="100" cy="75" r="14"/></g><g class="sp"><path d="M100 75L100 25A50 50 0 0 1 143 50Z" fill="#2F55F5" fill-opacity=".28"/><path d="M100 75L143 50" stroke="#2F55F5" stroke-width="2.4"/></g><circle class="bl d2" cx="78" cy="56" r="3.5" fill="#2F55F5"/><circle class="bl d5" cx="122" cy="96" r="3.5" fill="#FF6F61"/>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">盤前雷達</span>
+</a>
+<!-- 作品：皮膚病變分類 -->
+<a class="box" data-group="dl" href="skin.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #EAF0FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#A9B5E6"><circle class="bl" cx="100" cy="48" r="13"/><circle class="bl d1" cx="127" cy="63" r="9"/><circle class="bl d2" cx="127" cy="92" r="11"/><circle class="bl d3" cx="100" cy="106" r="8"/><circle class="bl d4" cx="73" cy="92" r="12"/><circle class="bl d5" cx="73" cy="63" r="8"/></g><circle cx="100" cy="77" r="12" fill="#FF6F61"/>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">皮膚病變分類</span>
+</a>
+<!-- 作品：眼底血管分割 -->
+<a class="box" data-group="dl" href="eye.html" style="display: block; padding: 8px 8px 14px; border-radius: 16px; border: 1px solid #DCE3F8; background: #FFFFFF; color: #1D2452; text-decoration: none">
+<svg viewBox="0 0 200 150" aria-hidden="true" style="display: block; width: 100%; height: auto; border-radius: 10px; background: #FFEDEA" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#1D2452"><rect class="bl" x="36" y="34" width="12" height="82" rx="3"/><rect class="bl d1" x="58" y="58" width="12" height="58" rx="3"/><rect class="bl d2" x="80" y="82" width="12" height="34" rx="3"/><rect class="bl d3" x="108" y="82" width="12" height="34" rx="3"/><rect class="bl d4" x="130" y="58" width="12" height="58" rx="3"/><rect class="bl d5" x="152" y="34" width="12" height="82" rx="3"/></g><g stroke="#A9B5E6" stroke-dasharray="2 5"><path d="M52 42H148"/><path d="M74 66H126"/></g>
+</svg>
+<span style="display: block; padding: 12px 6px 0; font-size: 16px; font-weight: 700; line-height: 1.45">眼底血管分割</span>
+</a>
+</div>
+</section>
+
+<!-- contact -->
+<section class="pane" id="p-contact" hidden>
+<h2 style="margin: 0 0 24px; padding-bottom: 16px; border-bottom: 1px solid #DCE3F8; font-size: 26px; font-weight: 700; line-height: 1.4">聯絡方式</h2>
+<p style="margin: 0">想聊專案合作，或對我的作品有問題，都歡迎寫信給我。</p>
+<div style="margin-top: 28px; display: grid; gap: 16px; max-width: 460px">
+<a href="mailto:evelynchou1220@gmail.com" style="color: #1D2452; text-decoration: none; display: flex; align-items: center; gap: 18px; padding: 18px 20px; border-radius: 14px; background: #EDF1FF"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F55F5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 6H21V18H3ZM3 7L12 13.5L21 7"/></svg><span style="min-width: 0; overflow-wrap: anywhere"><strong style="display: block">Email</strong>evelynchou1220@gmail.com</span></a>
+<a href="https://github.com/evelynchou1220-beep" style="display: flex; align-items: center; gap: 18px; padding: 18px 20px; border-radius: 14px; background: #FFE6E2; color: #1D2452; text-decoration: none"><span style="flex: none; display: flex; width: 30px; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7L3 12L8 17M16 7L21 12L16 17M13.5 5L10.5 19"/></svg></span><span style="min-width: 0; overflow-wrap: anywhere"><strong style="display: block">GitHub</strong>evelynchou1220-beep</span></a>
+</div>
+</section>
+</div>
+</div>
+</div>
+<script>
+const P = {}, cv = document.getElementById('bg'), mode = document.getElementById('mode');
+const tabs = ['home', 'about', 'path', 'works', 'contact'];
+// 換頁
+function show(id) {
+  if (!tabs.includes(id)) id = 'home';
+  mode.className = id === 'home' ? 'home' : 'inner';
+  document.querySelectorAll('.pane').forEach((s) => { s.hidden = s.id !== 'p-' + id; });
+  document.querySelectorAll('.nav button').forEach((b) => b.setAttribute('aria-current', b.dataset.go === id));
+}
+const fromHash = () => { show(location.hash.slice(1)); window.scrollTo(0, 0); };
+document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => { location.hash = b.dataset.go; }));
+window.addEventListener('hashchange', fromHash);
+// 作品篩選
+document.querySelectorAll('.flt').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('.flt').forEach((o) => o.setAttribute('aria-pressed', o === b));
+  document.querySelectorAll('.box').forEach((w) => { w.hidden = b.dataset.filter !== 'all' && w.dataset.group !== b.dataset.filter; });
+}));
+// 粒子背景
+function setup() {
+    const c = cv; if (!c) return;
+    const w = c.clientWidth, h = c.clientHeight, d = Math.min(window.devicePixelRatio || 1, 2);
+    if (!w || !h || (P.w === w && P.h === h)) return;
+    c.width = w * d; c.height = h * d; P.w = w; P.h = h; P.g = c.getContext('2d'); P.g.setTransform(d, 0, 0, d, 0, 0);
+    const colors = ['#2F55F5', '#FF6F61', '#FFCB45', '#5CC8F2', '#8A6BF2'];
+    const n = Math.round(Math.min(190, Math.max(40, w * h / 7000)));
+    P.ps = Array.from({ length: n }, (_, i) => { const a = Math.random() * 6.283, s = 0.25 + Math.random() * 0.55; return { x: Math.random() * w, y: Math.random() * h, vx: Math.cos(a) * s, vy: Math.sin(a) * s, r: i % 16 === 0 ? 7 : 2.2, c: colors[i % 5] }; });
+  }
+function draw(step) {
+    const g = P.g, ps = P.ps, w = P.w, h = P.h, m = P.mouse; if (!g) return;
+    g.clearRect(0, 0, w, h);
+    for (let i = 0; i < ps.length; i++) {
+      const p = ps[i];
+      if (step) {
+        if (m) { const dx = p.x - m.x, dy = p.y - m.y, q = Math.hypot(dx, dy); if (q < 130 && q > 1) { p.x += dx / q * 1.6; p.y += dy / q * 1.6; } }
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < -20) p.x = w + 20; if (p.x > w + 20) p.x = -20; if (p.y < -20) p.y = h + 20; if (p.y > h + 20) p.y = -20;
+      }
+      for (let j = i + 1; j < ps.length; j++) {
+        const q = Math.hypot(p.x - ps[j].x, p.y - ps[j].y);
+        if (q < 115) { g.globalAlpha = (1 - q / 115) * 0.3; g.strokeStyle = '#8E9BD0'; g.lineWidth = 1; g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(ps[j].x, ps[j].y); g.stroke(); }
+      }
+      const s = Math.hypot(p.vx, p.vy), ux = p.vx / s, uy = p.vy / s;
+      g.strokeStyle = p.c; g.lineCap = 'round';
+      for (let k = 3; k > 0; k--) { g.globalAlpha = 0.42 - k * 0.1; g.lineWidth = p.r * 1.7; g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(p.x - ux * k * (p.r + 1.6), p.y - uy * k * (p.r + 1.6)); g.stroke(); }
+      g.globalAlpha = 1; g.fillStyle = p.c; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fill();
+    }
+  }
+let raf;
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+function loop() { draw(true); raf = requestAnimationFrame(loop); }
+function start() { cancelAnimationFrame(raf); setup(); if (still.matches) draw(false); else loop(); }
+still.addEventListener('change', start);
+new ResizeObserver(() => { setup(); if (still.matches) draw(false); }).observe(cv);
+window.addEventListener('pointermove', (e) => { const r = cv.getBoundingClientRect(); P.mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; });
+document.addEventListener('pointerleave', () => { P.mouse = null; });
+fromHash();
+start();
+</script>
+</body>
+</html>
